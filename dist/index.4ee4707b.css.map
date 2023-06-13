@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;AAGA","sources":["src/styles/style.css"],"sourcesContent":["nav{\r\n    background-color: bisque;\r\n}\r\n.active {\r\n    color: green;\r\n}"],"names":[],"version":3,"file":"index.4ee4707b.css.map","sourceRoot":"/__parcel_source_root/"}

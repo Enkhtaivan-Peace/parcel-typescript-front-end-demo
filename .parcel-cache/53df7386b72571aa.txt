@@ -1,0 +1,9 @@
+8
+79D:\projects\javascript-typescript\lesson\parcel-demo\dist\index.a290398e.js.map133301636496249897 0
+63D:\projects\javascript-typescript\lesson\parcel-demo\src\app.ts133301635529732306 0
+57D:\projects\javascript-typescript\lesson\parcel-demo\dist133301636496259870 1
+63D:\projects\javascript-typescript\lesson\parcel-demo\index.html133301635658980493 0
+75D:\projects\javascript-typescript\lesson\parcel-demo\dist\index.a290398e.js133301636496190058 0
+56D:\projects\javascript-typescript\lesson\parcel-demo\src133301635149900799 1
+64D:\projects\javascript-typescript\lesson\parcel-demo\src\User.ts133301635355586048 0
+68D:\projects\javascript-typescript\lesson\parcel-demo\dist\index.html133301636496190058 0

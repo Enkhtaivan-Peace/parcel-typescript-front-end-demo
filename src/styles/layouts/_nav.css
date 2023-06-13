@@ -1,0 +1,17 @@
+nav {
+   background-image: url("../../assets/cc.jpg");
+   background-size: cover;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    cursor: pointer;
+}
+
+.active {
+    color: green;
+}

@@ -1,0 +1,9 @@
+:root {
+    --color-blue: #34ace0;
+    --color-green: #33d9b2;
+    --color-green-1: #9aecdb;
+    --color-yellow: #ffda79;
+    --transition: 0.3s;
+    --border-width: 5px;
+    --border-radius: 10px;
+}

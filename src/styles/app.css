@@ -1,0 +1,18 @@
+@import "reset.css";
+
+/** common css **/
+@import "common/_vars.css";
+@import "common/_spacing.css";
+@import "common/_containers.css";
+@import "common/_typography.css";
+@import "common/_form.css";
+
+/** main layouts css **/
+@import "layouts/_header.css";
+@import "layouts/_nav.css";
+@import "layouts/_sidebar.css";
+@import "layouts/_main.css";
+@import "layouts/_footer.css";
+
+/** pages css  **/
+@import "pages/home.css";
