@@ -1,4 +1,4 @@
-declare type MenuItems = {
+declare type MenuItem = {
     name : string;
     href: `/${string}`;
 }

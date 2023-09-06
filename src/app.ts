@@ -1,7 +1,7 @@
 import  { Header, Menu, Sidebar } from  "./layouts"
 import "./styles/app.css"
 
-const menuItems:MenuItems[] = [
+const menuItems:MenuItem[] = [
         { name: 'Home', href: '/home.html' },
         { name: 'About', href: '/about.html' },
         { name: 'Info', href: '/info.html' },
@@ -10,7 +10,7 @@ const menuItems:MenuItems[] = [
 const menu = new Menu('top-menu')
 menu.initialize()
 
-const sidebarItems:MenuItems[] = [
+const sidebarItems:MenuItem[] = [
     { name: 'form', href: '/form.html' },
     { name: 'buttons', href: '/buttons.html' },
     { name: 'sliders', href: '/sliders.html' },

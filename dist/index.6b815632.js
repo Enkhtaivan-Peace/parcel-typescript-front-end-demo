@@ -142,7 +142,7 @@
       this[globalName] = mainExports;
     }
   }
-})({"2d4Zr":[function(require,module,exports) {
+})({"iWseA":[function(require,module,exports) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = null;
@@ -636,7 +636,7 @@ var _footerDefault = parcelHelpers.interopDefault(_footer);
 var _sidebar = require("./sidebar");
 var _sidebarDefault = parcelHelpers.interopDefault(_sidebar);
 
-},{"./header":"1RLuG","./menu":"d0Gdz","./content":"cClcA","./footer":"7rGdU","./sidebar":"8Pd9s","@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf"}],"1RLuG":[function(require,module,exports) {
+},{"./header":"1RLuG","./menu":"d0Gdz","./content":"cClcA","./footer":"7rGdU","./sidebar":"8Pd9s","@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"1RLuG":[function(require,module,exports) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 class Header {
@@ -644,7 +644,7 @@ class Header {
 }
 exports.default = Header;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf"}],"is8Pf":[function(require,module,exports) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"iyxjv":[function(require,module,exports) {
 exports.interopDefault = function(a) {
     return a && a.__esModule ? a : {
         default: a
@@ -686,7 +686,7 @@ class Menu extends (0, _navMenuDefault.default) {
 }
 exports.default = Menu;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf","../common/NavMenu":"hR8rg"}],"hR8rg":[function(require,module,exports) {
+},{"../common/NavMenu":"hR8rg","@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"hR8rg":[function(require,module,exports) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 class NavMenu {
@@ -711,7 +711,7 @@ class NavMenu {
 }
 exports.default = NavMenu;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf"}],"cClcA":[function(require,module,exports) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"cClcA":[function(require,module,exports) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 class Content {
@@ -719,7 +719,7 @@ class Content {
 }
 exports.default = Content;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf"}],"7rGdU":[function(require,module,exports) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"7rGdU":[function(require,module,exports) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 class Footer {
@@ -727,7 +727,7 @@ class Footer {
 }
 exports.default = Footer;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf"}],"8Pd9s":[function(require,module,exports) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"8Pd9s":[function(require,module,exports) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 var _navMenu = require("../common/NavMenu");
@@ -739,6 +739,6 @@ class Sidebar extends (0, _navMenuDefault.default) {
 }
 exports.default = Sidebar;
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"is8Pf","../common/NavMenu":"hR8rg"}],"gvqqn":[function() {},{}]},["2d4Zr","kuM8f"], "kuM8f", "parcelRequire94c2")
+},{"../common/NavMenu":"hR8rg","@parcel/transformer-js/src/esmodule-helpers.js":"iyxjv"}],"gvqqn":[function() {},{}]},["iWseA","kuM8f"], "kuM8f", "parcelRequire94c2")
 
 //# sourceMappingURL=index.6b815632.js.map

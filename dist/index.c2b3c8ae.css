@@ -96,9 +96,9 @@ aside {
 }
 
 main {
+  flex-direction: column;
   width: 100%;
   min-height: 80vh;
-  flex-direction: column;
   display: flex;
 }
 
@@ -109,8 +109,8 @@ main {
 }
 
 footer {
-  width: 100%;
   background-color: #faebd7;
+  width: 100%;
   container-type: inline-size;
 }
 
